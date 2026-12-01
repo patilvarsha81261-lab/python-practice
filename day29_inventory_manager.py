@@ -2,7 +2,6 @@
 
 inventory = {}
 
-
 def add_item():
     name = input("Enter item name: ").lower()
 
